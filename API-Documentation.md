@@ -1,0 +1,1 @@
+Documentation regarding how the application interfaces with the Google Calendar API.
